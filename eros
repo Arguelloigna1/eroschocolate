@@ -1,0 +1,4 @@
+git init
+git remote add origin https://github.com/Arguelloigna1/eroschocolate.git
+git add .
+git commit -m "Primer commit"
